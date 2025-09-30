@@ -1,0 +1,16 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://minsymudf6hm"]
+
+[ext_resource type="Texture2D" uid="uid://2qq005v0occq" path="res://images/basicTileset.png" id="1_4acih"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cg7ky"]
+resource_name = "Basic Terrain"
+texture = ExtResource("1_4acih")
+texture_region_size = Vector2i(90, 90)
+0:0/0 = 0
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-45, 45, -45, -45, 45, -45, 45, 45)
+
+[resource]
+tile_size = Vector2i(90, 90)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_cg7ky")

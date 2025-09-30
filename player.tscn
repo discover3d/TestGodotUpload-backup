@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://diygwv781k3tm"]
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+motion_mode = 1
+floor_stop_on_slope = false
+floor_block_on_wall = false
